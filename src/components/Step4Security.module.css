@@ -1,0 +1,82 @@
+.intro {
+  font-size: 13px;
+  color: var(--gray-500);
+  line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+.intro strong { color: var(--gray-900); font-weight: 500; }
+
+.tabBar {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 1.1rem;
+}
+.tabBtn {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-sm);
+  background: var(--white);
+  color: var(--gray-500);
+  font-family: var(--font-body);
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.tabBtn:hover { border-color: var(--blue-300); color: var(--blue-700); }
+.tabActive {
+  background: var(--blue-950);
+  border-color: var(--blue-950);
+  color: var(--white);
+}
+
+.tabIntro {
+  font-size: 12px;
+  color: var(--gray-500);
+  margin-bottom: 0.6rem;
+}
+.tabIntro code {
+  font-family: var(--font-mono);
+  color: var(--blue-700);
+  font-size: 11px;
+}
+
+.sqlBlock {
+  background: var(--gray-900);
+  color: #a5b4fc;
+  border-radius: var(--r-md);
+  padding: 1rem 1.2rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.75;
+  overflow-x: auto;
+  border: 1px solid var(--gray-800);
+}
+
+.secItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.secItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.secPill {
+  flex-shrink: 0;
+  display: inline-block;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-200);
+  color: var(--blue-800);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 9px;
+  border-radius: 20px;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+}
+.secDesc {
+  font-size: 13px;
+  color: var(--gray-500);
+  line-height: 1.6;
+}

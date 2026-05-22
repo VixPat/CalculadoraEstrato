@@ -1,0 +1,19 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  padding: 3rem 1.5rem 4rem;
+}
+
+.wrapper {
+  max-width: 660px;
+  margin: 0 auto;
+}
+
+.content {
+  margin-top: 0;
+}

@@ -1,0 +1,245 @@
+/* ── Panel ── */
+.panel {
+  background: var(--white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--r-xl);
+  padding: 2rem 2rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 4px 16px rgba(15,23,42,0.04);
+}
+
+/* ── Legal header ── */
+.legalHeader {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gray-100);
+  margin-bottom: 1.5rem;
+}
+.eyebrow {
+  font-size: 10px;
+  color: var(--blue-600);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+.legalTitle {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--gray-900);
+  line-height: 1.25;
+  margin-bottom: 0.3rem;
+  font-weight: 400;
+  font-style: italic;
+}
+.legalSubtitle {
+  font-size: 12px;
+  color: var(--gray-500);
+}
+
+/* ── Section heading ── */
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+.sectionIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  border-radius: 6px;
+  color: var(--blue-600);
+  flex-shrink: 0;
+}
+.sectionText {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.sectionLine {
+  flex: 1;
+  height: 1px;
+  background: var(--gray-100);
+}
+
+/* ── Question row ── */
+.qRow {
+  margin-bottom: 1.4rem;
+}
+.qLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-900);
+  margin-bottom: 3px;
+}
+.qSub {
+  display: block;
+  font-size: 12px;
+  color: var(--gray-400);
+  margin-bottom: 0.55rem;
+}
+
+/* ── Option buttons — NO layout shift on select ── */
+.optGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 7px;
+}
+.optBtn {
+  padding: 0.55rem 0.8rem;
+  /* Use box-shadow for selected state instead of border-width change */
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-md);
+  background: var(--white);
+  color: var(--gray-500);
+  font-family: var(--font-body);
+  font-size: 13px;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.4;
+  /* No transform, no layout-affecting properties on state change */
+  box-shadow: inset 0 0 0 0px transparent;
+  transition: color 0.15s, background 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.optBtn:hover {
+  border-color: var(--blue-300);
+  color: var(--blue-700);
+  background: var(--blue-50);
+}
+.optBtn.selected {
+  border-color: var(--blue-600);
+  background: var(--blue-50);
+  color: var(--blue-800);
+  font-weight: 500;
+  box-shadow: inset 0 0 0 1px var(--blue-600);
+}
+
+/* ── Nav row ── */
+.navRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--gray-100);
+}
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-md);
+  background: var(--white);
+  color: var(--gray-500);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.btnSecondary:hover { border-color: var(--gray-400); color: var(--gray-700); }
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.55rem 1.25rem;
+  border: 1px solid var(--blue-600);
+  border-radius: var(--r-md);
+  background: var(--blue-600);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btnPrimary:hover:not(:disabled) { background: var(--blue-700); border-color: var(--blue-700); }
+.btnPrimary:disabled { opacity: 0.35; cursor: not-allowed; }
+
+/* ── Warn message ── */
+.warnMsg {
+  font-size: 12px;
+  color: var(--danger);
+  margin-top: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ── Legal block ── */
+.legalBlock {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--r-md);
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.75rem;
+}
+.legalBlockTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--blue-700);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 0.55rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.legalBlock ul {
+  list-style: none;
+  padding: 0;
+}
+.legalBlock li {
+  font-size: 13px;
+  color: var(--gray-500);
+  padding: 2px 0 2px 1rem;
+  position: relative;
+  line-height: 1.6;
+}
+.legalBlock li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--gray-300);
+  font-size: 11px;
+}
+
+/* ── Detail grid ── */
+.detailGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 1rem;
+}
+.detailCard {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--r-md);
+  padding: 0.7rem 0.9rem;
+}
+.detailLabel {
+  font-size: 10px;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 3px;
+}
+.detailValue {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-900);
+  word-break: break-all;
+}
+.mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--blue-700);
+}
